@@ -1,3 +1,11 @@
 name = "my-python-book"
 [assets]
 directory = "./_build/html"
+
+name = "my-python-book"
+[assets]
+directory = "./_build/html"
+
+[build]
+command = "pip install --no-cache-dir -r requirements.txt && jupyter-book build --html"
+b2802ad (Add build step to wrangler config and fix build command)
