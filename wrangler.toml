@@ -1,4 +1,5 @@
 name = "my-python-book"
+compatibility_date = "2026-11-27"
 
 [build]
 command = "pip install --no-cache-dir -r requirements.txt && jupyter-book build --html"
