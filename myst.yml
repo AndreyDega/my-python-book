@@ -13,3 +13,15 @@ site:
   # options:
   #   favicon: favicon.ico
   #   logo: site_logo.png
+
+project:
+  toc:
+    - file: index.md
+    - title: "Часть I. Основы Python" # Название группы в меню
+      children:
+        - file: chapter1.md
+        - file: chapter2.md
+    - title: "Часть II. Продвинутые темы"
+      children:
+        - file: chapter3.md
+        - file: chapter4.md
