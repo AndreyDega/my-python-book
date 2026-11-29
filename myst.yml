@@ -14,14 +14,18 @@ site:
   #   favicon: favicon.ico
   #   logo: site_logo.png
 
+version: 1
 project:
+  title: Моя книга по Python
+  # ... другие настройки проекта (authors и т.д.) ...
   toc:
     - file: index.md
-    - title: "Часть I. Основы Python" # Название группы в меню
+    - title: "Часть I. Основы Python"
       children:
-        - file: chapter1.md
-        - file: chapter2.md
-    - title: "Часть II. Продвинутые темы"
-      children:
-        - file: chapter3.md
-        - file: chapter4.md
+        - file: Списки.md
+        - file: Словари.md
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
