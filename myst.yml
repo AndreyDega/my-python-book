@@ -1,29 +1,14 @@
-# See docs at: https://mystmd.org/guide/frontmatter
 version: 1
-project:
-  id: 51f34c21-bd2e-42fa-95c0-a5ac4b70d79b
-  # title:
-  # description:
-  # keywords: []
-  # authors: []
-  # github:
-  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
-site:
-  template: book-theme
-  # options:
-  #   favicon: favicon.ico
-  #   logo: site_logo.png
 
-version: 1
 project:
   title: Моя книга по Python
-  # ... другие настройки проекта (authors и т.д.) ...
   toc:
     - file: index.md
     - title: "Часть I. Основы Python"
       children:
         - file: Списки.md
         - file: Словари.md
+
 site:
   template: book-theme
   # options:
