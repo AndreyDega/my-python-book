@@ -4,4 +4,10 @@
   <url>
     <loc>http://pre.render</loc>
   </url>
+  <url>
+    <loc>http://pre.render/</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/-1</loc>
+  </url>
 </urlset>
